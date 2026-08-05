@@ -1,5 +1,5 @@
 # MICRO_NOTES_APP
-MicroNotes ---Assignment Report NAME – GAUTAM RAJ, ROLL NO – 2405111530062, REPSITORY –  DATE – August 4, 2026
+MicroNotes ---Assignment Report NAME – GAUTAM RAJ, ROLL NO – 2405111530062, REPSITORY – https://github.com/GautamRaj-GLB/MICRO_NOTES_APP.git DATE – August 5, 2026
 
 Introduction For this assignment, I built a small notes application called MicroNotes. The main purpose of the project was to understand the basic connection between a frontend and a backend. The app allows a user to enter a note title and content, add the note, and see the saved notes in a list. The notes are stored in a simple JavaScript array on the server while the server is running.
 
